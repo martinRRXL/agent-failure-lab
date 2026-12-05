@@ -1,0 +1,31 @@
+{
+  "naive_retry": {
+    "invoices": 2
+  },
+  "idempotent_restart": {
+    "first": {
+      "state": "UNKNOWN",
+      "invoice_id": null
+    },
+    "retry": {
+      "state": "SUCCEEDED",
+      "invoice_id": 1
+    },
+    "invoices_for_order": 1
+  },
+  "concurrent_workers": {
+    "workers": 8,
+    "distinct_invoice_ids": 1
+  },
+  "no_idempotency": {
+    "unavailable_lookup": {
+      "state": "UNKNOWN",
+      "invoice_id": null
+    },
+    "reconciled": {
+      "state": "SUCCEEDED",
+      "invoice_id": 1
+    },
+    "invoices": 1
+  }
+}
